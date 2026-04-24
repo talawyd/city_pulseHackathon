@@ -1,0 +1,19 @@
+{
+  "name": "city-pulse-hackathon",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix admin\" \"npm run dev --prefix client\" \"npm run dev --prefix server\"",
+    "install-admin": "npm install --prefix admin",
+    "install-client": "npm install --prefix client",
+    "install-server": "npm install --prefix server",
+    "install-all": "npm run install-admin && npm run install-client && npm run install-server"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "mysql2": "^3.22.2"
+  }
+}
